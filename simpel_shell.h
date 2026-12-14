@@ -9,11 +9,11 @@
 #include <sys/wait.h>
 #include <sys/stat.h>
 
-extern char **environ;
+extern char **envir; 
 
-void forkos(char *command, char **args);
-int whileprocess(char *program_name);
-char *find_command(char *command);
-char *tokenizator(char *path_copy, char *command);
+void forkos(char *command, char **args); /* fonction responsable des fork process*/
+int whileprocess(char *program_name); /* la boucle infinie qui est le coeur le shell*/
+char *find_command(char *command); /* la fonction charger de retrouver les commandes */
+char *tokenizator(char *path_copy, char *command); /* la fonction qui d'écoupe le envir en ligne de commande */
 
 #endif /* SIMPLE_SHELL_H */
