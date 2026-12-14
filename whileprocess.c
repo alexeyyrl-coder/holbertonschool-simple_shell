@@ -10,7 +10,7 @@ int whileprocess(char *program_name)
 	{
 		if (isatty(STDIN_FILENO))
 		{
-			printf("#skibidifun$ "); /* j'ai mis ça pour le kiffe je vais changer plus tard*/
+			printf("#skibidi_67$ "); /* j'ai mis ça pour le kiffe je vais changer plus tard*/
 			fflush(stdout); /* le fflush force l'affichage du terminal */
 		}
 		
@@ -18,7 +18,10 @@ int whileprocess(char *program_name)
 
 		
 		if (!buffer) /* gestion des erreur */
-		return (0);
+		{
+			printf("\n");
+			return (0);
+		}
 
 		if (*buffer != '\0')
 		{

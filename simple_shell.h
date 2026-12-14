@@ -15,7 +15,7 @@ void forkos(char *command, char **args); /* fonction responsable des fork proces
 int whileprocess(char *program_name); /* la boucle infinie qui est le coeur le shell*/
 
 char *tokenizator(char *path_copy, char *command); /* la fonction découpe le PATH en ligne de commande */
-char *user_input(char *user_take); /* Recupere et nettoie la saisie utilisateur */
+char *user_input(void); /* Recupere et nettoie la saisie utilisateur */
 char *find_command(char *command); /* la fonction charger de retrouver les commandes */
 
 #endif /* SIMPLE_SHELL_H */

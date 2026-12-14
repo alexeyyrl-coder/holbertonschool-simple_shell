@@ -20,5 +20,5 @@ char *user_input(void)
 	if (command[use_tak - 1] == '\n') /*fonction charger de rampacer le \n par /0 */
 		command[use_tak - 1] = '\0';
 	
-		return (command);
+	return (command);
 }
