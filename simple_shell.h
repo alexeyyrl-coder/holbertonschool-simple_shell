@@ -14,7 +14,7 @@ extern char **environ; /* la variable globale qui contient les variables d'envir
 void forkos(char *command, char **args); /* fonction responsable des fork process*/
 int whileprocess(char *program_name); /* la boucle infinie qui est le coeur le shell*/
 
-char *tokenizator(char *path_copy, char *command); /* la fonction découpe le PATH en ligne de commande */
+char **tokenizator(char *args_chain, const char *separator); /* la fonction découpe le PATH en ligne de commande */
 char *user_input(void); /* Recupere et nettoie la saisie utilisateur */
 char *find_command(char *command); /* la fonction charger de retrouver les commandes */
 

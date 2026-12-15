@@ -32,7 +32,7 @@ void forkos(char *command, char **args)
         }
         while (result == -1 && errno == EINTR);
 
-        if (result == -1);
+        if (result == -1)
         {
             perror("waitpid");
         }
