@@ -1,0 +1,12 @@
+# Executable
+hsh
+
+# Object files
+*.o
+
+# Debug files
+*.out
+
+# Vim temporary files
+*.swp
+*.swo
