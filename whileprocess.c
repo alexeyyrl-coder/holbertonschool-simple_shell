@@ -2,8 +2,8 @@
 
 int whileprocess(char *program_name)
 {
-
 	char *buffer = NULL;
+	char **args;
 	(void)program_name;
 
 	while (1)
@@ -13,10 +13,10 @@ int whileprocess(char *program_name)
 			printf("#skibidi_67$ "); /* j'ai mis ça pour le kiffe je vais changer plus tard*/
 			fflush(stdout); /* le fflush force l'affichage du terminal */
 		}
-		
+
 		buffer = user_input(); /* une fonction char *user_input(void) qui prend les input du clavier */
 
-		
+
 		if (!buffer) /* gestion des erreur */
 		{
 			/* Cela évite d'ajouter un retour à la ligne inutile à la fin du mode non interactif */
@@ -28,17 +28,16 @@ int whileprocess(char *program_name)
 		if (*buffer != '\0')
 		{
 			/*c'est ici que tu va appeler le Forkos la fonction qui gérent les fork du programme*/
-			char *args[2];
+			args = tokenizator(buffer, " \t");
+			if (args && args[0])
+			{
+				forkos(args[0],args);
+			}
+			free(args);
 
-			args[0] = buffer;
-			args[1] = NULL;
-
-			forkos(buffer,args);
 		}
-		
-		
+
 		free(buffer);
 	}
-	
 
 }
