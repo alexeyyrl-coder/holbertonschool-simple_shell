@@ -4,7 +4,7 @@
 
 ### Leonid
 
-crétion
+
 #### outil utiliser
 
 betty : norma de la syntaxe du code
