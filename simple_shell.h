@@ -9,7 +9,7 @@
 #include <sys/wait.h>
 #include <sys/stat.h>
 
-extern char **envir; /* la variable globale qui contient les variables d'environnement du processus*/
+extern char **environ; /* la variable globale qui contient les variables d'environnement du processus*/
 
 void forkos(char *command, char **args); /* fonction responsable des fork process*/
 int whileprocess(char *program_name); /* la boucle infinie qui est le coeur le shell*/
