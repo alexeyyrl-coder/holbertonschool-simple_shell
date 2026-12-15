@@ -19,7 +19,9 @@ int whileprocess(char *program_name)
 		
 		if (!buffer) /* gestion des erreur */
 		{
-			printf("\n");
+			if (isatty(STDIN_FILENO))
+        		printf("\n");
+
 			return (0);
 		}
 
